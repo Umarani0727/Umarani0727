@@ -3,7 +3,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:36BCF7&height=200&section=header&text=Umarani%20Bethamalla&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Aspiring%20Software%20Developer%20%7C%20Python%20Developer%20%7C%20AI%20Enthusiast&descAlignY=58&descSize=15" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Passionate+About+Technology;Exploring+Python+%7C+AI+%7C+Machine+Learning;Learning+Today%2C+Building+Tomorrow!" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Passionate+About+Data+and+Technology;Exploring+Python+%7C+AI+%7C+Machine+Learning;Learning+Today%2C+Building+Tomorrow!" />
 
 <br/>
 
@@ -15,13 +15,13 @@
 
 ## 👩‍💻 About Me
 
-Hello! I'm **Umarani Bethamalla**, a B.Tech Computer Science student passionate about programming, Artificial Intelligence, and emerging technologies.
+Hello! I'm **Umarani Bethamalla**, a B.Tech Computer Science student passionate about programming, data analytics, and emerging technologies.
 
 I enjoy learning new technologies, exploring innovative ideas, and developing my technical skills through practical projects.
 
 - 🎓 B.Tech Computer Science Student
-- 🐍 Exploring Python Programming
 - 📊 Interested in Data Analytics and Data Science
+- 🐍 Exploring Python Programming
 - 🤖 Learning Artificial Intelligence and Machine Learning
 - 🧠 Interested in Deep Learning and Generative AI
 - ✍️ Technical Content Writer on Medium
@@ -55,10 +55,6 @@ I enjoy learning new technologies, exploring innovative ideas, and developing my
 
 ### Data Analytics & Visualization
 
-<p>
-<img src="https://skillicons.dev/icons?i=python" />
-</p>
-
 - NumPy
 - Pandas
 - Matplotlib
@@ -69,8 +65,7 @@ I enjoy learning new technologies, exploring innovative ideas, and developing my
 - Scikit-learn
 - TensorFlow
 - PyTorch
-- Deep Learning
-- Generative AI
+- OpenCV
 
 ### Web Technologies & Databases
 
@@ -89,7 +84,7 @@ I enjoy learning new technologies, exploring innovative ideas, and developing my
 ## 📚 Currently Learning
 
 - Python for Data Analytics
-- NumPy and Pandas
+- Data Cleaning and Data Preprocessing
 - Data Visualization Techniques
 - Machine Learning Algorithms
 - Deep Learning Fundamentals
