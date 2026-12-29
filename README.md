@@ -27,10 +27,6 @@ I enjoy learning new technologies, exploring innovative ideas, and developing my
 - ✍️ Technical Content Writer on Medium
 - 🌱 Focused on continuous learning and growth
 
-<div align="center">
-<img src="https://raw.githubusercontent.com/innng/innng/master/assets/kyubey.gif" width="280" alt="Coding animation"/>
-</div>
-
 ---
 
 ## 🎯 Career Interests
